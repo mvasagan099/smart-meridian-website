@@ -24,7 +24,9 @@ Any static host works:
 - **GitHub Pages:** Settings → Pages → Deploy from branch → `main` / root
 - **Netlify / Vercel:** import this repo; no build command, publish directory `.`
 
+## Contact details on the site
+- Phone / WhatsApp: +971 56 862 5256
+- Email: smartmeridiangeneraltrading@gmail.com
+
 ## To do
-- Replace the placeholder logo with the client's logo
-- Add the business email address
 - Confirm the exact office number in the address

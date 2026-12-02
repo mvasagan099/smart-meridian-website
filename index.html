@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Meridian Trading</title>
+<meta name="description" content="Smart Meridian General Trading L.L.C, Dubai: import and export of fresh fruits, pulses, grains, rice, sugar, spices and allied agricultural products.">
+<meta property="og:title" content="Smart Meridian General Trading L.L.C">
+<meta property="og:description" content="Dubai-based import and export of fruits, pulses, grains, sugar and allied agri products.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim')</script>
+<style>
+/* VOICE  occasion: a confident, modern trading-house website, warm and trustworthy
+   IDEA   the jute sack and cargo label, made modern: wide stencil type, harvest-colour tiles, a living harbour scene
+   PICTURE an animated cargo dhow loaded with sacks and fruit crates on Dubai Creek at golden hour
+   COLOUR leaf green bands, wheat gold support, pomegranate red accent, white ground; each product its own harvest gradient
+   TYPE   Archivo wide 800 for display, Archivo for text
+   LAYOUT title across the top of a green band, scene full-bleed beneath, product ticker; phone stacks title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1710);--ink:light-dark(#14201a,#edf2ea);--muted:light-dark(#4a5a4f,#a7b7ab);--panel:light-dark(#f5f4ee,#152319);--line:light-dark(#e2ded2,#263629);--green:light-dark(#1b4a2a,#11301c);--green2:light-dark(#2e7a43,#45a160);--tint:light-dark(#e6f2e8,#1b3524);--wheat:#e8b84a;--red:#d24a2f;--onG:#f4efe0;--ease:cubic-bezier(.2,.75,.2,1)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+h1,h2,h3{font-stretch:118%;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.4vw,62px)}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0}
+.lead{font-size:17px;color:var(--muted);max-width:62ch}
+.ico{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;transition:transform .25s var(--ease),box-shadow .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff66 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px #0006}
+.btn:hover::after{transform:translateX(120%)}
+.btn .ico{transition:transform .25s var(--ease)}
+.btn:hover .ico{transform:translateX(3px)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--wheat);outline-offset:2px}
+.b-gold{background:var(--wheat);color:#1a1405}
+.b-line{border-color:#f4efe080;color:var(--onG)}
+.b-line:hover{background:#ffffff14}
+.b-red{background:var(--red);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:var(--onG);transition:background .3s,box-shadow .3s}
+header.scrolled{background:color-mix(in srgb,var(--green) 88%,transparent);backdrop-filter:blur(10px);box-shadow:0 8px 24px -12px #0008}
+.nav{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1340px;margin-inline:auto;transition:padding .3s}
+header.scrolled .nav{padding-block:8px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo .mark{transition:transform .5s var(--ease)}
+.logo:hover .mark{transform:rotate(-8deg) scale(1.05)}
+.logo b{font-stretch:122%;font-weight:800;font-size:18px;line-height:1;display:block;letter-spacing:-.01em}
+.logo small{font-size:11.5px;opacity:.7;display:block;margin-top:3px;letter-spacing:.04em}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{position:relative;flex:none;text-decoration:none;padding:10px 12px;font-weight:600;font-size:15px}
+.links a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--wheat);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.links a:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:42px;padding:0 18px;flex:none}
+/* hero */
+.hero{background:var(--green);color:var(--onG);padding-top:clamp(36px,5vw,72px);position:relative}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:end;padding-inline:max(5vw,16px)}
+.hero p.lead{color:#e1e8d6;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;gap:12px}
+.fact{display:flex;gap:14px;align-items:center;padding:12px 16px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff1c;transition:background .3s,transform .3s var(--ease)}
+.fact:hover{background:#ffffff1c;transform:translateX(4px)}
+.fact .ib{width:40px;height:40px;border-radius:12px;background:var(--wheat);color:#1a1405;display:grid;place-items:center;flex:none}
+.fact span{display:block;font-size:13px;opacity:.75}
+.fact strong{font-size:16px}
+.scene{display:block;width:100%;height:clamp(240px,36vw,440px);margin-top:clamp(28px,4vw,48px)}
+.anim .hero h1,.anim .hero .lead,.anim .hero .cta,.anim .fact{animation:up .9s var(--ease) both}
+.anim .hero .lead{animation-delay:.12s}
+.anim .hero .cta{animation-delay:.24s}
+.anim .fact:nth-child(1){animation-delay:.3s}
+.anim .fact:nth-child(2){animation-delay:.4s}
+.anim .fact:nth-child(3){animation-delay:.5s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.boat{animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px) rotate(.4deg)}}
+.cloud{animation:drift 60s linear infinite}
+.cloud.c2{animation-duration:85s;animation-delay:-30s}
+@keyframes drift{from{transform:translateX(-300px)}to{transform:translateX(1400px)}}
+.sun{transform-box:fill-box;transform-origin:center;animation:glow 6s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.08);opacity:.28}}
+.waves path{stroke-dasharray:40 26;animation:wave 4s linear infinite}
+@keyframes wave{to{stroke-dashoffset:-132}}
+.birds{animation:fly 22s linear infinite}
+@keyframes fly{from{transform:translate(-120px,20px)}to{transform:translate(1300px,-40px)}}
+.wing{transform-box:fill-box;transform-origin:center bottom;animation:flap .6s ease-in-out infinite alternate}
+@keyframes flap{to{transform:scaleY(.35)}}
+/* ticker */
+.ticker{background:var(--wheat);color:#1a1405;overflow:hidden;padding:14px 0;border-block:1px solid #0000001a}
+.track{display:flex;gap:44px;width:max-content;animation:tick 38s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track span{display:flex;align-items:center;gap:12px;font-weight:800;font-stretch:120%;font-size:18px;white-space:nowrap}
+.track span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red)}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* reveal on scroll */
+.anim .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.anim .rv.in{opacity:1;transform:none}
+/* sections */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:40px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.stamp{display:grid;gap:14px}
+.feat{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border-radius:18px;background:var(--panel);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .35s}
+.feat:hover{transform:translateX(6px);border-color:var(--green2)}
+.chip-ic{width:48px;height:48px;border-radius:14px;background:var(--tint);color:var(--green2);display:grid;place-items:center;flex:none;transition:transform .4s var(--ease)}
+.feat:hover .chip-ic{transform:rotate(-8deg) scale(1.08)}
+.feat p{color:var(--muted);font-size:15px;margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s;overflow:hidden}
+.card::before{content:"";position:absolute;width:180px;height:180px;right:-60px;top:-60px;border-radius:50%;background:var(--g1);opacity:.1;transition:transform .6s var(--ease),opacity .4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 40px -24px #0005;border-color:transparent}
+.card:hover::before{transform:scale(1.6);opacity:.16}
+.tile{position:relative;width:64px;height:64px;border-radius:18px;background:linear-gradient(140deg,var(--g1),var(--g2));display:grid;place-items:center;box-shadow:0 10px 20px -10px var(--g2);transition:transform .5s var(--ease)}
+.tile svg{width:34px;height:34px}
+.card:hover .tile{transform:rotate(-10deg) scale(1.08)}
+.card p{color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.chips span{font-size:13px;padding:4px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.why{background:var(--green);color:var(--onG)}
+.why .lead{color:#dfe6d3}
+.pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.pt{padding:24px;border-radius:20px;background:#ffffff0c;border:1px solid #ffffff1a;transition:background .35s,transform .35s var(--ease)}
+.pt:hover{background:#ffffff18;transform:translateY(-6px)}
+.pt .ib{width:52px;height:52px;border-radius:16px;background:var(--wheat);color:#1a1405;display:grid;place-items:center;margin-bottom:16px}
+.pt p{font-size:15px;color:#dfe6d3;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;position:relative}
+.steps::before{content:"";position:absolute;top:35px;left:9%;right:9%;height:3px;background:linear-gradient(90deg,var(--green2),var(--wheat));border-radius:3px;transform-origin:left}
+.anim .steps::before{transform:scaleX(0);transition:transform 1.6s var(--ease) .2s}
+.anim .steps.in::before{transform:scaleX(1)}
+.step .dot{position:relative;width:72px;height:72px;border-radius:50%;background:var(--bg);border:2px solid var(--green2);color:var(--green2);display:grid;place-items:center;margin-bottom:18px;transition:background .3s,color .3s,transform .4s var(--ease)}
+.step .dot .ico{width:30px;height:30px}
+.step:hover .dot{background:var(--green2);color:#fff;transform:scale(1.08)}
+.anim .steps .dot{transform:scale(.4);opacity:0;transition:transform .6s var(--ease),opacity .6s,background .3s,color .3s;transition-delay:var(--d,0s)}
+.anim .steps.in .dot{transform:none;opacity:1}
+.step p{color:var(--muted);font-size:15px;margin-top:8px}
+.markets{background:var(--panel)}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}
+.regions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.region{display:flex;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:transform .35s var(--ease),border-color .35s}
+.region:hover{transform:translateY(-4px);border-color:var(--wheat)}
+.region .pin{width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--green2);display:grid;place-items:center;flex:none}
+.region b{display:block}
+.region span{font-size:14px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+.info{display:grid;gap:14px;align-content:start}
+.item{display:flex;gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--panel);transition:transform .35s var(--ease),border-color .35s}
+.item:hover{transform:translateX(6px);border-color:var(--green2)}
+.item .chip-ic{width:46px;height:46px}
+.item span{display:block;font-size:13px;color:var(--muted)}
+.item strong{font-size:16px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{border-color:var(--green2);box-shadow:0 0 0 4px color-mix(in srgb,var(--green2) 18%,transparent);outline:none}
+textarea{min-height:110px;resize:vertical}
+.err{color:var(--red);font-size:14px;min-height:1em}
+.ok{display:none;grid-column:1/-1;background:var(--bg);border:2px solid var(--green2);border-radius:16px;padding:18px;animation:up .6s var(--ease) both}
+.ok.show{display:block}
+.ok p{margin:6px 0 12px;color:var(--muted)}
+footer{background:#0e2416;color:#d9e2d0;padding:40px max(5vw,16px) 30px;font-size:14px}
+.foot{max-width:1240px;margin-inline:auto;display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-start}
+.foot p{opacity:.85}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25a35a;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px -6px #0008;transition:transform .3s var(--ease)}
+.wa:hover{transform:scale(1.08)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25a35a;animation:ring 2.4s ease-out infinite}
+@keyframes ring{to{transform:scale(1.7);opacity:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pts{grid-template-columns:repeat(2,minmax(0,1fr))}.mk,.contact,.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.hero-top,.head{grid-template-columns:minmax(0,1fr)}.nav{flex-wrap:wrap;gap:8px}.links{order:3;width:100%;margin-left:0}.nav .btn{margin-left:auto}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.steps::before{display:none}}
+@media(max-width:560px){.grid,.pts,.regions,form{grid-template-columns:minmax(0,1fr)}.logo small{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3cf6b"/><stop offset="1" stop-color="#d99a24"/></linearGradient>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.6 4-2.2 1.4a11 11 0 006.7 6.7l1.4-2.2 4 1.6V19a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 01-12.3 7.4L3.5 20.5l1.6-4.5a8.4 8.4 0 1115.4-4.4z"/><path d="M9 9.5c.3 2.4 2.6 4.8 5 5.2l1-1.4"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9M8 5.3l8 4.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.7-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.8-7.5-9.5V6z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5a1 1 0 011-1h8l8 8-9 9z"/><circle cx="8" cy="8" r="1.6"/></symbol>
+    <symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 15.5h18l-2.6 4.5H5.6z"/><path d="M6 15.5V10h12v5.5M9.5 10V6.5h5V10M12 3.5v3"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8M8 10.5h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M8.6 12.2l2.3 2.3 4.5-4.6"/></symbol>
+  </defs>
+</svg>
+
+<header id="hdr">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Smart Meridian home">
+      <svg class="mark" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="13" fill="url(#lg)"/>
+        <circle cx="22" cy="22" r="12.5" fill="none" stroke="#1b4a2a" stroke-width="2.4" opacity=".35"/>
+        <path d="M22 9.5c7.5 4 9.5 15.5 0 25-9.5-9.5-7.5-21 0-25z" fill="#1b4a2a"/>
+        <path d="M22 13v21" stroke="#f3cf6b" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M22 20l4-3M22 25l-4-3M22 29.5l3.6-2.6" stroke="#f3cf6b" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      <span><b>Smart Meridian</b><small>GENERAL TRADING L.L.C</small></span>
+    </a>
+    <div class="links">
+      <a href="#about">About</a><a href="#products">Products</a><a href="#process">How we work</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn b-gold" href="#contact">Get a quote</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <h1>Fruits, pulses, grains and sugar, traded from Dubai to the world</h1>
+        <p class="lead">Smart Meridian General Trading imports and exports agricultural and allied products, sourcing from trusted growers and delivering quality-checked cargo to buyers across markets.</p>
+        <div class="cta">
+          <a class="btn b-gold" href="#contact">Request a quote <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="btn b-line" href="https://wa.me/971568625256" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg> WhatsApp us</a>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="ib"><svg class="ico"><use href="#i-pin"/></svg></div><div><span>Based in</span><strong>AL SUQ AL KABEER, DUBAI</strong></div></div>
+        <div class="fact"><div class="ib"><svg class="ico"><use href="#i-phone"/></svg></div><div><span>Call or WhatsApp</span><strong style="white-space:nowrap">+971 56 862 5256</strong></div></div>
+        <div class="fact"><div class="ib"><svg class="ico"><use href="#i-swap"/></svg></div><div><span>We trade</span><strong>Import &amp; export</strong></div></div>
+      </div>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A cargo dhow loaded with grain sacks and fruit crates on Dubai Creek at sunset">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4a2a"/><stop offset=".55" stop-color="#d98a3a"/><stop offset="1" stop-color="#f3c564"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c6b78"/><stop offset="1" stop-color="#143a43"/></linearGradient>
+      <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a5a2c"/><stop offset="1" stop-color="#5e3216"/></linearGradient>
+      <g id="sack"><path d="M0 34c0-20 4-30 22-34 18 4 22 14 22 34 0 6-10 8-22 8S0 40 0 34z" fill="#d9b77a"/><path d="M22 0c18 4 22 14 22 34 0 6-10 8-22 8z" fill="#c29c5e"/><path d="M14 2c4-4 12-4 16 0" stroke="#8a6a36" stroke-width="3" fill="none"/><path d="M8 24h28" stroke="#d24a2f" stroke-width="3"/></g>
+      <g id="crate"><rect width="52" height="34" rx="2" fill="#b77a3e"/><rect width="52" height="34" rx="2" fill="none" stroke="#7b4a20" stroke-width="2"/><path d="M0 11h52M0 23h52" stroke="#7b4a20" stroke-width="2"/><circle cx="11" cy="-4" r="7" fill="#f08a24"/><circle cx="24" cy="-5" r="7" fill="#f5a033"/><circle cx="37" cy="-4" r="7" fill="#e9791c"/><circle cx="18" cy="-10" r="6" fill="#f6b043"/><circle cx="31" cy="-10" r="6" fill="#ee8a26"/></g>
+      <g id="cl"><ellipse cx="40" cy="20" rx="40" ry="12"/><ellipse cx="62" cy="12" rx="26" ry="14"/><ellipse cx="28" cy="12" rx="18" ry="10"/></g>
+      <g id="bird"><path class="wing" d="M0 6q6-8 12 0q6-8 12 0" fill="none" stroke="#3a2a1c" stroke-width="2.2" stroke-linecap="round"/></g>
+    </defs>
+    <rect width="1200" height="440" fill="url(#sky)"/>
+    <circle class="sun" cx="880" cy="250" r="115" fill="#ffd77a" opacity=".18"/>
+    <circle cx="880" cy="250" r="70" fill="#ffd77a" opacity=".92"/>
+    <g fill="#fff4dc" opacity=".35"><use class="cloud" href="#cl" x="0" y="70"/><use class="cloud c2" href="#cl" x="0" y="130" transform="scale(1)"/></g>
+    <g class="birds"><use href="#bird" x="0" y="120"/><use href="#bird" x="34" y="104" transform="scale(1)"/><use href="#bird" x="60" y="128"/></g>
+    <g fill="#7a5a3a" opacity=".45">
+      <rect x="40" y="200" width="60" height="110"/><rect x="110" y="170" width="44" height="140"/><rect x="165" y="215" width="70" height="95"/><rect x="980" y="190" width="56" height="120"/><rect x="1045" y="160" width="40" height="150"/><rect x="1095" y="205" width="80" height="105"/>
+    </g>
+    <g fill="#4d3a2a" opacity=".7">
+      <path d="M690 310V150l8-40 8 40v160z"/><rect x="250" y="230" width="70" height="80"/><rect x="330" y="200" width="48" height="110"/><path d="M390 310v-90q24-30 48 0v90z"/><rect x="760" y="215" width="56" height="95"/><rect x="826" y="240" width="90" height="70"/><rect x="560" y="236" width="64" height="74"/><path d="M470 310v-60h20v-20h20v20h20v60z"/>
+    </g>
+    <rect y="300" width="1200" height="140" fill="url(#sea)"/>
+    <g class="waves" stroke="#ffd77a" stroke-width="3" stroke-linecap="round" opacity=".5" fill="none"><path d="M780 322h220M760 340h280M800 358h180"/><path d="M60 345h260M940 385h240M20 400h200" stroke="#9fd0d6"/></g>
+    <g class="boat">
+      <path d="M300 360h560l-40 58H360z" fill="#00000033" transform="translate(10 12)"/>
+      <path d="M260 330h640l-60 70H330z" fill="url(#hull)"/>
+      <path d="M260 330h640l-8 10H268z" fill="#c08048"/>
+      <path d="M330 400h510l-10 10H340z" fill="#3d2010"/>
+      <path d="M560 330V120" stroke="#5e3216" stroke-width="7"/>
+      <path d="M566 128c90 40 140 120 150 196H566z" fill="#f4efe0"/>
+      <path d="M566 128c40 40 60 120 62 196h-62z" fill="#e2d8bf"/>
+      <path d="M556 112l14-4 2 12-14 4z" fill="#d24a2f"/>
+      <use href="#sack" x="300" y="288"/><use href="#sack" x="346" y="288"/><use href="#sack" x="392" y="288"/><use href="#sack" x="438" y="288"/><use href="#sack" x="484" y="288"/>
+      <use href="#sack" x="323" y="250"/><use href="#sack" x="369" y="250"/><use href="#sack" x="415" y="250"/><use href="#sack" x="461" y="250"/>
+      <use href="#sack" x="346" y="212"/><use href="#sack" x="392" y="212"/><use href="#sack" x="438" y="212"/>
+      <use href="#crate" x="730" y="296"/><use href="#crate" x="786" y="296"/><use href="#crate" x="758" y="252"/>
+      <text x="430" y="372" fill="#f4efe0" font-family="Archivo,sans-serif" font-weight="800" font-size="20" letter-spacing="4" style="font-stretch:125%">SMART MERIDIAN</text>
+    </g>
+  </svg>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <h2>A Dubai trading house for agricultural goods</h2>
+      <p class="lead" style="margin-top:18px">From our office in the heart of Dubai's old trading district, we connect producers and buyers of everyday food staples and allied products.</p>
+      <p style="margin-top:14px">We handle the full trade: finding the right origin, agreeing specifications and price, checking quality before loading, and arranging packing, documentation and shipping. Buyers get one accountable partner for each order, from enquiry to arrival.</p>
+    </div>
+    <div class="stamp">
+      <div class="feat rv" style="--d:.05s"><div class="chip-ic"><svg class="ico"><use href="#i-swap"/></svg></div><div><h3>Import and export</h3><p>Bringing goods into the UAE and supplying overseas buyers.</p></div></div>
+      <div class="feat rv" style="--d:.15s"><div class="chip-ic"><svg class="ico"><use href="#i-box"/></svg></div><div><h3>Bulk and packed cargo</h3><p>Sacks, cartons and containers, packed to the buyer's needs.</p></div></div>
+      <div class="feat rv" style="--d:.25s"><div class="chip-ic"><svg class="ico"><use href="#i-globe"/></svg></div><div><h3>Dubai as a hub</h3><p>Well placed between Asia, Africa, the Gulf and Europe.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="products" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>What we trade</h2>
+      <p class="lead">Staple foods and allied agricultural products, sourced to agreed grades and packed for export or local supply.</p>
+    </div>
+    <div class="grid" id="prodGrid"></div>
+  </div>
+</section>
+
+<section class="band why">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Why buyers work with us</h2>
+      <p class="lead">Food trade runs on trust. We keep every order clear, checked and on schedule.</p>
+    </div>
+    <div class="pts" id="pts"></div>
+  </div>
+</section>
+
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>How an order moves</h2>
+      <p class="lead">A simple, transparent process from your first message to delivery at your port.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Request a quote</h2>
+      <p class="lead">Tell us the product, quantity and destination. We reply on WhatsApp or by phone.</p>
+    </div>
+    <div class="contact">
+      <div class="info">
+        <a class="item rv" href="tel:+971568625256"><div class="chip-ic"><svg class="ico"><use href="#i-phone"/></svg></div><div><span>Phone</span><strong style="white-space:nowrap">+971 56 862 5256</strong></div></a>
+        <a class="item rv" style="--d:.1s" href="https://wa.me/971568625256" target="_blank" rel="noopener"><div class="chip-ic" style="background:#25a35a;color:#fff"><svg class="ico"><use href="#i-chat"/></svg></div><div><span>WhatsApp</span><strong style="white-space:nowrap">+971 56 862 5256</strong></div></a>
+        <a class="item rv" style="--d:.2s" href="https://www.google.com/maps/search/?api=1&amp;query=Mashreq+3+Al+Suq+Al+Kabeer+Dubai" target="_blank" rel="noopener"><div class="chip-ic" style="background:var(--red);color:#fff"><svg class="ico"><use href="#i-pin"/></svg></div><div><span>Office, open in Google Maps</span><strong>301, Mashreq 3, Al Suq Al Kabeer, Dubai, United Arab Emirates</strong></div></a>
+      </div>
+      <form id="quote" class="rv" style="--d:.1s" novalidate>
+        <label>Your name<input id="f-name" autocomplete="name" required></label>
+        <label>Company<input id="f-company" autocomplete="organization"></label>
+        <label>Phone or WhatsApp<input id="f-phone" type="tel" autocomplete="tel" required></label>
+        <label>Country<input id="f-country" autocomplete="country-name"></label>
+        <label>Product<select id="f-product"></select></label>
+        <label>Quantity<input id="f-qty" placeholder="e.g. 2 containers or 50 tonnes"></label>
+        <label class="full">Details<textarea id="f-msg" placeholder="Grade, packing, destination port, timeline"></textarea></label>
+        <p class="err full" id="f-err" role="alert"></p>
+        <button class="btn b-red full" type="submit">Send enquiry <svg class="ico"><use href="#i-arrow"/></svg></button>
+        <div class="ok" id="f-ok" role="status">
+          <h3>Your enquiry is ready</h3>
+          <p>Tap below to send it to our team on WhatsApp. Or call +971 56 862 5256.</p>
+          <a class="btn b-gold" id="f-wa" href="https://wa.me/971568625256" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg> Send on WhatsApp</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot">
+    <div style="display:flex;gap:12px;align-items:center"><svg width="36" height="36" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="url(#lg)"/><path d="M22 9.5c7.5 4 9.5 15.5 0 25-9.5-9.5-7.5-21 0-25z" fill="#1b4a2a"/><path d="M22 13v21" stroke="#f3cf6b" stroke-width="1.8" stroke-linecap="round"/></svg><div><b style="font-stretch:120%;font-size:17px">Smart Meridian General Trading L.L.C</b><p>Import and export of agricultural and allied products</p></div></div>
+    <div><p>301, Mashreq 3, Al Suq Al Kabeer<br>Dubai, United Arab Emirates</p></div>
+    <div><p>+971 56 862 5256<br>© <span id="yr">2026</span> Smart Meridian General Trading L.L.C</p></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/971568625256" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ico" style="width:28px;height:28px"><use href="#i-chat"/></svg></a>
+
+<script>
+{
+  // Optional: paste a Google Apps Script web-app URL here to also save enquiries to Google Sheets.
+  const SHEET_URL = '';
+  const WA = '971568625256';
+
+  // Modern product glyphs, white on a gradient tile (24px grid)
+  const W = 'fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"';
+  const GLYPH = {
+    fruit:'<svg viewBox="0 0 24 24" '+W+'><path d="M12 8c-2.2-1.6-6.6-1-7 3.4-.4 4.4 2.6 9.6 5 9.6 1 0 1.3-.5 2-.5s1 .5 2 .5c2.4 0 5.4-5.2 5-9.6C18.6 7 14.2 6.4 12 8z" fill="#ffffff33"/><path d="M12 8c0-2 .8-3.6 2.4-4.6"/><path d="M13.5 5.5c1.6-1.8 4-1.8 5-.8-1 1.6-3.2 2-5 .8z" fill="#fff"/></svg>',
+    pulses:'<svg viewBox="0 0 24 24" '+W+'><ellipse cx="8" cy="9" rx="4" ry="3" fill="#ffffff33"/><ellipse cx="16" cy="10" rx="4" ry="3" fill="#fff" stroke="none"/><ellipse cx="11" cy="16" rx="4" ry="3" fill="#ffffff66"/><path d="M6.5 9h3M9.5 16h3"/></svg>',
+    grain:'<svg viewBox="0 0 24 24" '+W+'><path d="M12 21V6"/><path d="M12 9c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 9c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 14c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 14c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 19c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 19c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4z" fill="#ffffff40"/></svg>',
+    sugar:'<svg viewBox="0 0 24 24" '+W+'><path d="M12 3.5l7.5 4.2v8.6L12 20.5l-7.5-4.2V7.7z" fill="#ffffff26"/><path d="M4.5 7.7L12 12l7.5-4.3M12 12v8.5"/><path d="M12 3.5l7.5 4.2L12 12 4.5 7.7z" fill="#fff" stroke-opacity=".9" fill-opacity=".85"/></svg>',
+    spice:'<svg viewBox="0 0 24 24" '+W+'><path d="M7 8c2-1 3.4 0 4 2 1.4 4.6 4.6 7.6 9 9-5.6 2-12.6-1.2-14-7-.4-1.8-.2-3.2 1-4z" fill="#ffffff40"/><path d="M7 8c-.6-2 .4-3.8 2.4-4.4"/><path d="M6.6 7.6c1-.8 2.6-.8 3.4.2"/></svg>',
+    allied:'<svg viewBox="0 0 24 24" '+W+'><path d="M9 3.5s5 5.6 5 9a5 5 0 01-10 0c0-3.4 5-9 5-9z" fill="#ffffff40"/><path d="M6.8 13.4a2.4 2.4 0 002.2 2.2"/><ellipse cx="17.5" cy="16" rx="3.2" ry="4" fill="#fff" stroke="none"/><path d="M17.5 12.4v7.2" stroke-opacity=".5"/></svg>'
+  };
+
+  const PRODUCTS = [
+    {ic:'fruit', g:['#ffa447','#ee6420'], t:'Fresh fruits', d:'Seasonal fruits packed and shipped with care to keep them fresh on arrival.', x:['Mangoes','Bananas','Citrus','Pomegranates','Apples']},
+    {ic:'pulses', g:['#cf9258','#8c4f20'], t:'Pulses and lentils', d:'Clean, sorted pulses in standard export grades and packing.', x:['Toor dal','Chickpeas','Moong','Masoor','Urad']},
+    {ic:'grain', g:['#f2c65a','#cf901b'], t:'Grains and rice', d:'Staple grains and rice varieties for wholesale and food industry buyers.', x:['Basmati rice','Non-basmati rice','Wheat','Maize','Millets']},
+    {ic:'sugar', g:['#7fb0d6','#3f73a0'], t:'Sugar', d:'Refined and raw sugar in bulk or bagged form to buyer specification.', x:['White refined','Raw sugar','ICUMSA grades']},
+    {ic:'spice', g:['#ef5a45','#a91f1f'], t:'Spices', d:'Whole and ground spices with consistent colour, aroma and quality.', x:['Chilli','Turmeric','Cumin','Coriander','Pepper']},
+    {ic:'allied', g:['#5cbf72','#2a7a43'], t:'Allied products', d:'Related agri and food products sourced on request.', x:['Edible oils','Dry fruits','Nuts','Seeds']}
+  ];
+
+  const POINTS = [
+    {i:'shield', t:'Quality checked', d:'Cargo is inspected against agreed grades before loading.'},
+    {i:'globe', t:'Wide sourcing', d:'A network of growers and suppliers across producing regions.'},
+    {i:'tag', t:'Fair pricing', d:'Clear quotes with terms agreed before any commitment.'},
+    {i:'ship', t:'Reliable logistics', d:'Packing, paperwork and shipping arranged to your port.'}
+  ];
+
+  const STEPS = [
+    {i:'msg', t:'Enquiry', d:'Share the product, grade, quantity and destination.'},
+    {i:'search', t:'Sourcing and quote', d:'We find the right origin and send a clear offer.'},
+    {i:'check', t:'Quality and packing', d:'Goods are checked and packed to specification.'},
+    {i:'ship', t:'Shipping', d:'Documents and freight handled through to your port.'}
+  ];
+
+
+  const $ = id => document.getElementById(id);
+  const ico = n => '<svg class="ico"><use href="#i-'+n+'"/></svg>';
+
+  $('prodGrid').innerHTML = PRODUCTS.map((p,k) => '<article class="card rv" style="--d:'+(k%3*.1)+'s;--g1:'+p.g[0]+';--g2:'+p.g[1]+'"><div class="tile" aria-hidden="true">'+GLYPH[p.ic]+'</div><h3>'+p.t+'</h3><p>'+p.d+'</p><div class="chips">'+p.x.map(c=>'<span>'+c+'</span>').join('')+'</div></article>').join('');
+  $('pts').innerHTML = POINTS.map((p,k) => '<div class="pt rv" style="--d:'+(k*.1)+'s"><div class="ib">'+ico(p.i)+'</div><h3>'+p.t+'</h3><p>'+p.d+'</p></div>').join('');
+  $('steps').innerHTML = STEPS.map((p,k) => '<div class="step"><div class="dot" style="--d:'+(.3+k*.35)+'s">'+ico(p.i)+'</div><h3>'+p.t+'</h3><p>'+p.d+'</p></div>').join('');
+  $('steps').classList.add('rv-steps');
+  $('f-product').innerHTML = PRODUCTS.map(p => '<option>'+p.t+'</option>').join('') + '<option>Other</option>';
+  const words = ['Basmati rice','Toor dal','Chickpeas','White sugar','Wheat','Fresh mangoes','Spices','Edible oils','Dry fruits','Maize','Pomegranates','Lentils'];
+  const row = words.map(w => '<span>'+w+'</span>').join('');
+  $('track').innerHTML = row + row;
+  $('yr').textContent = new Date().getFullYear();
+
+  // header shrink on scroll
+  const hdr = $('hdr');
+  const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > 20);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // reveal on scroll
+  const targets = [...document.querySelectorAll('.rv'), $('steps')];
+  if (document.documentElement.classList.contains('anim')) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    targets.forEach(t => io.observe(t));
+    setTimeout(() => targets.forEach(t => t.classList.add('in')), 6000);
+  } else {
+    targets.forEach(t => t.classList.add('in'));
+  }
+
+  $('quote').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => $(id).value.trim();
+    const name = v('f-name'), phone = v('f-phone');
+    if (!name || !phone) { $('f-err').textContent = 'Please add your name and a phone or WhatsApp number.'; return; }
+    $('f-err').textContent = '';
+    const data = {name, company:v('f-company'), phone, country:v('f-country'), product:v('f-product'), quantity:v('f-qty'), message:v('f-msg')};
+    const text = 'Enquiry from website\nName: '+data.name+(data.company?'\nCompany: '+data.company:'')+'\nPhone: '+data.phone+(data.country?'\nCountry: '+data.country:'')+'\nProduct: '+data.product+(data.quantity?'\nQuantity: '+data.quantity:'')+(data.message?'\nDetails: '+data.message:'');
+    $('f-wa').href = 'https://wa.me/'+WA+'?text='+encodeURIComponent(text);
+    $('f-ok').classList.add('show');
+    $('f-ok').scrollIntoView({block:'nearest'});
+    if (SHEET_URL) {
+      try { fetch(SHEET_URL, {method:'POST', mode:'no-cors', body:JSON.stringify(data)}).catch(()=>{}); } catch (_) {}
+    }
+  });
+}
+</script>
+</body>
+</html>
